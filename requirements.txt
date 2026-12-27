@@ -1,0 +1,8 @@
+# 运行必需
+uiautomator2>=2.16   # 读取 H5/WebView 弹题文字；缺失时会退回 adb shell uiautomator dump
+Pillow               # make_icon.py 生成 zhidao.ico
+
+# shots/ 下的调试脚本额外需要（可选，不装也能正常运行主程序）
+# rapidocr_onnxruntime
+# opencv-python
+# numpy

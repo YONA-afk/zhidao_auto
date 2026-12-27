@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 运行时产物（题库、状态、日志）
+data/
+logs/
+
+# 调试快照（截图 / UI 层级 / OCR 输出）
+shots/*.png
+shots/*.jpg
+shots/*.xml
+shots/*.txt
+shots/*.log
+# ...但离线自检用的 UI 夹具要入库
+!shots/hier_*.xml
+!shots/popup_*.xml
+
+# 第三方 adb 工具（体积大，请自行下载 Android platform-tools 放入 platform-tools/）
+platform-tools/
+tools/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
